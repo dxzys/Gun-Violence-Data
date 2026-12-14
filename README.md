@@ -4,7 +4,7 @@ An up-to-date master dataset of all [Gun Violence Archive](https://www.gunviolen
 #### [View map](https://dxzys.github.io/Gun-Violence-Data/map.html)
 
 ## Statistics
->*Last updated: December 13, 2026*
+>*Last updated: December 14, 2026*
 - **Total Incidents**: 6316
 - **Incidents in 2026**: 458
 - **Most recent incident**: December 11, 2026 in Memphis, Tennessee
