@@ -4,11 +4,11 @@ An up-to-date master dataset of all [Gun Violence Archive](https://www.gunviolen
 #### [View map](https://dxzys.github.io/Gun-Violence-Data/map.html)
 
 ## Statistics
->*Last updated: December 15, 2026*
-- **Total Incidents**: 6318
-- **Incidents in 2026**: 460
-- **Most recent incident**: December 13, 2026 in Los Lunas, New Mexico
-  - Casualties: 0 killed, 4 injured
+>*Last updated: December 16, 2026*
+- **Total Incidents**: 6319
+- **Incidents in 2026**: 461
+- **Most recent incident**: December 15, 2026 in Charleston, South Carolina
+  - Casualties: 1 killed, 3 injured
 
 # Framework
 The Gun Violence Archive (GVA) provides public [reports](https://www.gunviolencearchive.org/reports) of gun violence incidents in the U.S. (most notably mass shootings) that are downloadable in `.csv` format. Mass shootings (defined by GVA as incidents where 4+ people are shot, excluding the perpetrator) unfortunately happen far too often in the United States and are reported both in general *(Mass Shootings - All Years)* and by year *(Mass Shootings in 20xx)* as a result.
