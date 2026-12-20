@@ -4,7 +4,7 @@ An up-to-date master dataset of all [Gun Violence Archive](https://www.gunviolen
 #### [View map](https://dxzys.github.io/Gun-Violence-Data/map.html)
 
 ## Statistics
->*Last updated: December 19, 2026*
+>*Last updated: December 20, 2026*
 - **Total Incidents**: 6319
 - **Incidents in 2026**: 461
 - **Most recent incident**: December 15, 2026 in Charleston, South Carolina
