@@ -4,7 +4,7 @@ An up-to-date master dataset of all [Gun Violence Archive](https://www.gunviolen
 #### [View map](https://dxzys.github.io/Gun-Violence-Data/map.html)
 
 ## Statistics
->*Last updated: December 30, 2026*
+>*Last updated: December 31, 2026*
 - **Total Incidents**: 6320
 - **Incidents in 2026**: 462
 - **Most recent incident**: December 27, 2026 in French Camp, California
